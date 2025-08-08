@@ -1,0 +1,40 @@
+body {
+    background-color: #098070;
+    font-family: 'Courier New', Courier, monospace;
+    color: #d2fdff;
+    text-align: center;
+  }
+  
+  .container {
+    margin-top: 50px;
+    padding: 20px;
+    border: 5px solid #24c7bf;
+    background-color: #098070;
+    display: inline-block;
+    border-radius: 10px;
+  }
+  
+  img {
+    width: 150px;
+    height: auto;
+  }
+  
+  button {
+    margin: 10px;
+    padding: 10px 20px;
+    background-color: #24c7bf;
+    color: #d2fdff;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 8px;
+  }
+  
+  button:hover {
+    background-color: #24c7bf;
+  }
+  
+  .hidden {
+    display: none;
+  }
+  
